@@ -1,0 +1,21 @@
+{
+  "name": "Google Clone",
+  "short_name": "Google",
+  "icons": [
+    {
+      "src": "https://www.google.com/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "https://www.google.com/images/branding/product/ico/googleg_lodp.ico",
+      "sizes": "16x16 32x32",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4285f4",
+  "description": "A Google Search clone with enhanced features"
+}
